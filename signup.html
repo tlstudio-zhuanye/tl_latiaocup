@@ -184,7 +184,7 @@ header.nav .nav-in{width:min(1180px,92vw);margin:0 auto}
   <h1>报名<span>参赛</span></h1>
   <p class="lead">
     队伍编制：<b style="color:var(--text)">2 名选手 + 1 名指导教练</b>。
-    提交后即完成预报名，开赛时间与比赛安排将通过你留下的联系方式另行通知。
+    提交后即完成报名，审核结果、赛段安排与视频提交方式将通过你留下的联系方式另行通知。
   </p>
 
   <div class="card">
@@ -208,7 +208,7 @@ header.nav .nav-in{width:min(1180px,92vw);margin:0 auto}
         </div>
         <div class="field">
           <label>联系电话 / 微信 <b>*</b></label>
-          <input type="tel" name="contact" maxlength="40" required placeholder="用于接收开赛通知">
+          <input type="tel" name="contact" maxlength="40" required placeholder="用于接收赛程通知">
         </div>
         <div class="field full">
           <label>器材准备 <b>*</b></label>
@@ -290,7 +290,7 @@ async function doSubmit(ev){
       }else if(j.updated){
         setMsg(IC.ok, j.msg || "已更新你原来的那条报名（报名码不变）。");
       }else{
-        setMsg(IC.ok, "报名成功！队伍「" + (data.team||"") + "」已登记，开赛安排将另行通知。");
+        setMsg(IC.ok, "报名成功！队伍「" + (data.team||"") + "」已登记，审核结果与赛程安排将另行通知。");
       }
       btn.textContent = "已提交";
       ev.target.querySelectorAll("input,textarea").forEach(el=>el.disabled=true);
