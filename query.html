@@ -206,7 +206,7 @@ async function query(){
     const when = fmtTime(j.ts) ? "（提交于 " + fmtTime(j.ts) + "）" : "";
     if(j.st === "ok"){
       show("ok", "审核通过",
-        who + "已通过审核" + when + "。开赛时间、场地与分组将另行通知，请留意你留的联系方式。");
+        who + "已通过审核" + when + "。赛段安排、视频提交方式与分组将另行通知，请留意你留的联系方式。");
     }else if(j.st === "out"){
       show("err", "已退出比赛",
         who + "已退出本次比赛" + when + "，报名信息已清除。\n" +
